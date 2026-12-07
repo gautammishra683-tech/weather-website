@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>weather</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+
+<body>
+
+    <header class="topnav">
+
+        <a href="#" class="brand">
+            <span class="brand-icon">☀</span>
+            <span>Weatherly</span>
+        </a>
+
+        <form class="search-box" id="search-form">
+            <input type="text" id="city-input" placeholder="Search for a city..." aria-label="Search for a city">
+            <button type="submit" id="search-button">Search</button>
+        </form>
+
+        <div class="right-end">
+            <button class="signin-btn" type="button">Sign In</button>
+        </div>
+
+    </header>
+
+
+
+    <nav class="mid-bar">
+
+        <div class="class-container">
+
+            <a href="#today" class="nav-link active">Today</a>
+
+            <a href="#hourly" class="nav-link">Hourly</a>
+
+            <a href="#aqi" class="nav-link">AQI</a>
+
+            <a href="#ten-days" class="nav-link">10-Day</a>
+
+            <a href="#monthly" class="nav-link">Monthly</a>
+
+            <a href="#cold-flu" class="nav-link">Health</a>
+
+        </div>
+
+    </nav>
+
+
+    <div class="current-weather">
+
+        <h2 id="city-name">City Name</h2>
+
+        <h3 id="weather-condition">Current Weather</h3>
+
+        <img id="weather-icon" src="images/sunny.png" alt="Current weather">
+
+        <p id="temperature">Temperature: °C</p>
+
+        <div class="weather-stats">
+
+            <div class="weather-stat">
+                <img src="images/humidity.png" alt="Humidity" class="detail-icon">
+                <p id="humidity">Humidity: %</p>
+            </div>
+
+            <div class="weather-stat">
+                <img src="images/wind.png" alt="Wind speed" class="detail-icon">
+                <p id="wind-speed">Wind Speed: km/h</p>
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <div class="weather-details">
+
+        <div class="detail-card">
+            <img src="images/thermometer.png" alt="Feels like temperature">
+            <p id="feels-like">Feels Like: °C</p>
+        </div>
+
+        <div class="detail-card">
+            <img src="images/eye.png" alt="Visibility">
+            <p id="visibility">Visibility: km</p>
+        </div>
+
+        <div class="detail-card">
+            <img src="images/pressure-gauge.png" alt="Atmospheric pressure">
+            <p id="pressure">Atmospheric Pressure: hPa</p>
+        </div>
+
+        <div class="detail-card">
+            <img src="images/sunrise.png" alt="Sunrise">
+            <p id="sunrise">Sunrise: Time</p>
+        </div>
+
+        <div class="detail-card">
+            <img src="images/sunsets.png" alt="Sunset">
+            <p id="sunset">Sunset: Time</p>
+        </div>
+
+    </div>
+
+
+    <section class="hourly-section" id="hourly">
+
+        <h2 class="hourly-h2">Hourly Forecast</h2>
+
+        <div class="hourly-forecast">
+
+            <div class="hourly-card">
+                <p class="hourly-time">Now</p>
+                <img src="images/sunny.png" alt="Sunny" class="hourly-icon">
+                <h3 class="hourly-temp">28°C</h3>
+                <p class="hourly-condition">Sunny</p>
+            </div>
+
+            <div class="hourly-card">
+                <p class="hourly-time">1 PM</p>
+                <img src="images/icons8-partly-cloudy-512.png" alt="Partly cloudy" class="hourly-icon">
+                <h3 class="hourly-temp">29°C</h3>
+                <p class="hourly-condition">Partly Cloudy</p>
+            </div>
+
+            <div class="hourly-card">
+                <p class="hourly-time">2 PM</p>
+                <img src="images/icons8-cloudy-512.png" alt="Cloudy" class="hourly-icon">
+                <h3 class="hourly-temp">30°C</h3>
+                <p class="hourly-condition">Cloudy</p>
+            </div>
+
+            <div class="hourly-card">
+                <p class="hourly-time">3 PM</p>
+                <img src="images/icons8-rainy-512.png" alt="Rainy" class="hourly-icon">
+                <h3 class="hourly-temp">27°C</h3>
+                <p class="hourly-condition">Rainy</p>
+            </div>
+
+            <div class="hourly-card">
+                <p class="hourly-time">4 PM</p>
+                <img src="images/icons8-thunderstorm-512.png" alt="Thunderstorm" class="hourly-icon">
+                <h3 class="hourly-temp">25°C</h3>
+                <p class="hourly-condition">Thunderstorm</p>
+            </div>
+
+            <div class="hourly-card">
+                <p class="hourly-time">5 PM</p>
+                <img src="images/sunsets.png" alt="Evening" class="hourly-icon">
+                <h3 class="hourly-temp">24°C</h3>
+                <p class="hourly-condition">Clear</p>
+            </div>
+            <div class="hourly-card">
+                <p class="hourly-time">8 PM</p>
+                <img src="images/full-moon.png" alt="Evening" class="hourly-icon">
+                <h3 class="hourly-temp">24°C</h3>
+                <p class="hourly-condition">Clear</p>
+            </div>
+            <div class="hourly-card">
+                <p class="hourly-time">11 PM</p>
+                <img src="images/partly-cloudy.png" alt="Evening" class="hourly-icon">
+                <h3 class="hourly-temp">24°C</h3>
+                <p class="hourly-condition">Clear</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <section class="ten-day-section" id="ten-days">
+
+        <h2 class="ten-day-title">10-Day Forecast</h2>
+        <p class="ten-day-subtitle">Weather for the next 10 days</p>
+
+        <div class="ten-day-forecast" id="ten-day-forecast">
+
+            <div class="day-card">
+                <p class="day-name">Today</p>
+                <img src="images/sunny.png" alt="Sunny" class="day-icon">
+                <p class="day-condition">Sunny</p>
+                <div class="day-temperatures">
+                    <span class="day-high">30°</span>
+                    <span class="day-low">22°</span>
+                </div>
+            </div>
+
+            <div class="day-card">
+                <p class="day-name">Monday</p>
+                <img src="images/icons8-partly-cloudy-512.png" alt="Partly cloudy" class="day-icon">
+                <p class="day-condition">Partly Cloudy</p>
+                <div class="day-temperatures">
+                    <span class="day-high">29°</span>
+                    <span class="day-low">21°</span>
+                </div>
+            </div>
+
+            <div class="day-card">
+                <p class="day-name">Tuesday</p>
+                <img src="images/icons8-cloudy-512.png" alt="Cloudy" class="day-icon">
+                <p class="day-condition">Cloudy</p>
+                <div class="day-temperatures">
+                    <span class="day-high">27°</span>
+                    <span class="day-low">20°</span>
+                </div>
+            </div>
+
+            <div class="day-card">
+                <p class="day-name">Wednesday</p>
+                <img src="images/icons8-rainy-512.png" alt="Rainy" class="day-icon">
+                <p class="day-condition">Rainy</p>
+                <div class="day-temperatures">
+                    <span class="day-high">25°</span>
+                    <span class="day-low">19°</span>
+                </div>
+            </div>
+
+            <div class="day-card">
+                <p class="day-name">Thursday</p>
+                <img src="images/sunny.png" alt="Sunny" class="day-icon">
+                <p class="day-condition">Sunny</p>
+                <div class="day-temperatures">
+                    <span class="day-high">31°</span>
+                    <span class="day-low">23°</span>
+                </div>
+            </div>
+
+            <div class="day-card">
+                <p class="day-name">Friday</p>
+                <img src="images/icons8-partly-cloudy-512.png" alt="Partly cloudy" class="day-icon">
+                <p class="day-condition">Partly Cloudy</p>
+                <div class="day-temperatures">
+                    <span class="day-high">28°</span>
+                    <span class="day-low">20°</span>
+                </div>
+            </div>
+
+            <div class="day-card">
+                <p class="day-name">Saturday</p>
+                <img src="images/icons8-cloudy-512.png" alt="Cloudy" class="day-icon">
+                <p class="day-condition">Cloudy</p>
+                <div class="day-temperatures">
+                    <span class="day-high">26°</span>
+                    <span class="day-low">18°</span>
+                </div>
+            </div>
+
+            <div class="day-card">
+                <p class="day-name">Sunday</p>
+                <img src="images/icons8-rainy-512.png" alt="Rainy" class="day-icon">
+                <p class="day-condition">Rainy</p>
+                <div class="day-temperatures">
+                    <span class="day-high">24°</span>
+                    <span class="day-low">18°</span>
+                </div>
+            </div>
+
+            <div class="day-card">
+                <p class="day-name">Monday</p>
+                <img src="images/sunny.png" alt="Sunny" class="day-icon">
+                <p class="day-condition">Sunny</p>
+                <div class="day-temperatures">
+                    <span class="day-high">30°</span>
+                    <span class="day-low">21°</span>
+                </div>
+            </div>
+
+            <div class="day-card">
+                <p class="day-name">Tuesday</p>
+                <img src="images/partly-cloudy.png" alt="Partly cloudy" class="day-icon">
+                <p class="day-condition">Partly Cloudy</p>
+                <div class="day-temperatures">
+                    <span class="day-high">29°</span>
+                    <span class="day-low">22°</span>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="monthly-section" id="monthly">
+
+        <div class="monthly-header" id="monthly-forecast">
+            <div>
+                <h2>Monthly Forecast</h2>
+                <p>Weather overview for the coming weeks</p>
+            </div>
+
+            <span class="monthly-badge">30-Day Outlook</span>
+        </div>
+
+        <div class="monthly-summary">
+
+            <div class="summary-card">
+                <span class="summary-label">Average Temperature</span>
+                <h3>27°C</h3>
+                <p>Monthly average</p>
+            </div>
+
+            <div class="summary-card">
+                <span class="summary-label">Expected Rainfall</span>
+                <h3>65 mm</h3>
+                <p>Estimated total</p>
+            </div>
+
+            <div class="summary-card">
+                <span class="summary-label">Sunny Days</span>
+                <h3>18 Days</h3>
+                <p>Estimated count</p>
+            </div>
+
+        </div>
+
+        <h3 class="monthly-subheading">Upcoming Weeks</h3>
+
+        <div class="monthly-weeks">
+
+            <div class="week-card">
+                <div class="week-info">
+                    <h4>Week 1</h4>
+                    <p>Mostly Sunny</p>
+                </div>
+
+                <img src="images/sunny.png" alt="Sunny" class="week-icon">
+
+                <div class="week-temperature">
+                    <span class="week-high">30°</span>
+                    <span class="week-low">21°</span>
+                </div>
+            </div>
+
+            <div class="week-card">
+                <div class="week-info">
+                    <h4>Week 2</h4>
+                    <p>Partly Cloudy</p>
+                </div>
+
+                <img src="images/partly-cloudy.png" alt="Partly cloudy" class="week-icon">
+
+                <div class="week-temperature">
+                    <span class="week-high">29°</span>
+                    <span class="week-low">20°</span>
+                </div>
+            </div>
+
+            <div class="week-card">
+                <div class="week-info">
+                    <h4>Week 3</h4>
+                    <p>Cloudy</p>
+                </div>
+
+                <img src="images/icons8-cloudy-512.png" alt="Cloudy" class="week-icon">
+
+                <div class="week-temperature">
+                    <span class="week-high">27°</span>
+                    <span class="week-low">19°</span>
+                </div>
+            </div>
+
+            <div class="week-card">
+                <div class="week-info">
+                    <h4>Week 4</h4>
+                    <p>Chance of Rain</p>
+                </div>
+
+                <img src="images/icons8-rainy-512.png" alt="Rainy" class="week-icon">
+
+                <div class="week-temperature">
+                    <span class="week-high">25°</span>
+                    <span class="week-low">18°</span>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="aqi-section" id="aqi">
+
+        <div class="aqi-header">
+            <div>
+                <h2>Air Quality Index</h2>
+                <p>Understand the air around you</p>
+            </div>
+
+            <img src="images/air-quality.png" alt="Air quality" class="aqi-header-icon">
+        </div>
+        <div class="aqi-main-card">
+
+            <div class="aqi-score-area">
+                <p class="aqi-label">Air Quality Index</p>
+
+                <div class="aqi-score">72</div>
+
+                <span class="aqi-status" id="aqi-status">Moderate</span>
+
+                <p class="aqi-description" id="aqi-description">
+                    Air quality is acceptable, but sensitive individuals
+                    may need to take extra care.
+                </p>
+            </div>
+
+            <div class="aqi-scale">
+                <div class="aqi-scale-bar"></div>
+
+                <div class="aqi-scale-labels">
+                    <span>Good</span>
+                    <span>Moderate</span>
+                    <span>Poor</span>
+                    <span>Severe</span>
+                </div>
+            </div>
+
+        </div>
+
+
+        <h3 class="pollutant-heading">Pollutant Details</h3>
+
+        <div class="pollutant-grid">
+
+            <div class="pollutant-card">
+                <p class="pollutant-name">PM2.5</p>
+                <h3 class="pollutant-value" id="pm25-value">24 <span>µg/m³</span></h3>
+                <p class="pollutant-description">Fine particles</p>
+            </div>
+
+            <div class="pollutant-card">
+                <p class="pollutant-name">PM10</p>
+                <h3 class="pollutant-value" id="pm10-value">48 <span>µg/m³</span></h3>
+                <p class="pollutant-description">Coarse particles</p>
+            </div>
+
+            <div class="pollutant-card">
+                <p class="pollutant-name">NO₂</p>
+                <h3 class="pollutant-value" id="no2-value">
+                    18 <span>µg/m³</span>
+                </h3>
+                <p class="pollutant-description">Nitrogen dioxide</p>
+            </div>
+
+            <div class="pollutant-card">
+                <p class="pollutant-name">O₃</p>
+                <h3 class="pollutant-value" id="o3-value">
+                    32 <span>µg/m³</span>
+                </h3>
+                <p class="pollutant-description">Ozone</p>
+            </div>
+        </div>
+
+    </section>
+
+    <section class="health-section" id="cold-flu">
+
+        <div class="health-header">
+            <div>
+                <h2>Cold &amp; Flu Health</h2>
+                <p>Simple tips to help you stay well in changing weather</p>
+            </div>
+            <img src="images/better-health.png" alt="Health and wellness" class="health-header-icon">
+        </div>
+
+        <!-- Weather Impact -->
+        <div class="health-highlight">
+            <span class="health-highlight-icon">🌦️</span>
+            <div>
+                <h3>Weather &amp; Your Health</h3>
+                <p>
+                    Cold or dry air may irritate your nose and throat.
+                    Colds and flu are caused by viruses, not by cold weather itself.
+                </p>
+            </div>
+        </div>
+
+
+        <h3 class="health-subheading">Stay Healthy</h3>
+
+        <div class="health-grid">
+
+            <div class="health-card">
+                <span class="health-icon">🧼</span>
+                <h3>Wash Your Hands</h3>
+                <p>
+                    Wash your hands regularly with soap and water,
+                    especially before eating.
+                </p>
+            </div>
+
+            <div class="health-card">
+                <span class="health-icon">💧</span>
+                <h3>Stay Hydrated</h3>
+                <p>
+                    Drink water regularly throughout the day.
+                    Warm drinks may soothe an irritated throat.
+                </p>
+            </div>
+
+            <div class="health-card">
+                <span class="health-icon">😴</span>
+                <h3>Get Enough Rest</h3>
+                <p>
+                    Sleep well and give your body time to recover
+                    when you feel unwell.
+                </p>
+            </div>
+
+            <div class="health-card">
+                <span class="health-icon">😷</span>
+                <h3>Prevent the Spread</h3>
+                <p>
+                    Cover coughs and sneezes, improve indoor ventilation,
+                    and avoid close contact when sick.
+                </p>
+            </div>
+
+        </div>
+
+
+        <div class="health-warning">
+            <span class="warning-icon">ℹ️</span>
+            <div>
+                <h3>When to Get Medical Help</h3>
+                <p>
+                    Seek urgent medical help for difficulty breathing,
+                    chest pain, or other severe symptoms. Contact a
+                    healthcare professional if symptoms worsen or persist.
+                </p>
+            </div>
+        </div>
+
+    </section>
+    <script src="index.js"></script>
+</body>
+
+</html>
